@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Mateus Teófilo</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body id="home">
+    <header>
+        <nav id="menu">
+            <ul>
+                <li><a href="#home" class="link"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#skills" class="link"><i class="fa-solid fa-brain"></i> Skills</a></li>
+                <li><a href="#formacao" class="link"><i class="fa-solid fa-graduation-cap"></i> Formação</a></li>
+                <li><a href="#projetos" class="link"><i class="fa-solid fa-trowel-bricks"></i> Projetos</a></li>
+                <li><a href="#" class="link" id="botao-tema"><i class="fa-solid fa-moon"></i> Tema</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+            <section id="ficha">
+                <img src="imagens/perfil.jpg" alt="Foto de perfil de Mateus Teófilo" class="foto">
+                <h1>Mateus Teófilo</h1>
+                <p class="subtitulo">Graduando em Engenharia de Software</p>
+                <p class="bio">
+                Estudante de Engenharia de Software com foco em desenvolvimento web full stack e back-end. Construo aplicações práticas utilizando HTML, CSS, JavaScript, Node.js, Python e bancos de dados, sempre versionando projetos no GitHub.
+                </p>
+                <a href="arquivos/curriculo-mateus-teofilo.pdf" download class="btn-cv">
+                <i class="fa-solid fa-file-arrow-down"></i> Baixar Currículo
+                </a>
+                <div id="social">
+                <a href="https://linkedin.com" target="_blank" rel="nofollow" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com" target="_blank" rel="nofollow" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" target="_blank" rel="nofollow" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </section>
+
+
+        <section id="detalhes">
+            <article id="skills">
+                <h2><i class="fa-solid fa-brain"></i> Stack Tecnológica & Skills</h2>
+
+                <div id="skill-container">
+                    <div class="skill-categoria">
+                        <h3><i class="fa-solid fa-code"></i> Front-end</h3>
+                        <div class="badges">
+                            <span class="badge"><i class="fa-brands fa-html5"></i> HTML5</span>
+                            <span class="badge"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                            <span class="badge"><i class="fa-brands fa-js"></i> JavaScript</span>
+                            <span class="badge"><i class="fa-solid fa-mobile-screen"></i> Design Responsivo</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-categoria">
+                        <h3><i class="fa-solid fa-server"></i> Back-end & Dados</h3>
+                        <div class="badges">
+                            <span class="badge"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                            <span class="badge"><i class="fa-brands fa-python"></i> Python</span>
+                            <span class="badge"><i class="fa-solid fa-database"></i> Banco de Dados / SQL</span>
+                            <span class="badge"><i class="fa-solid fa-plug"></i> APIs REST</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-categoria">
+                        <h3><i class="fa-solid fa-toolbox"></i> Ferramentas & Ambiente</h3>
+                        <div class="badges">
+                            <span class="badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+                            <span class="badge"><i class="fa-brands fa-github"></i> GitHub</span>
+                            <span class="badge"><i class="fa-brands fa-linux"></i> Linux</span>
+                            <span class="badge"><i class="fa-solid fa-terminal"></i> VS Code</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-categoria">
+                        <h3><i class="fa-solid fa-users"></i> Soft Skills</h3>
+                        <div class="badges">
+                            <span class="badge badge-soft">Comunicação</span>
+                            <span class="badge badge-soft">Trabalho em equipe</span>
+                            <span class="badge badge-soft">Liderança</span>
+                            <span class="badge badge-soft">Adaptabilidade</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+
+            <article id="formacao">
+                <h2><i class="fa-solid fa-graduation-cap"></i> Formação</h2>
+
+                <div id="formacao-container">
+                    <div class="curso">
+                        <p class="periodo">2024 - 2028</p>
+                        <h3 class="instituicao">Ampli Anhanguera</h3>
+                        <p class="titulacao">Bacharelado em Engenharia de Software</p>
+                    </div>
+                </div>
+            </article>
+
+            <article id="projetos">
+                <h2><i class="fa-solid fa-trowel-bricks"></i> Projetos</h2>
+
+                <div id="filtros-projetos">
+                    <button class="btn-filtro ativo" data-filtro="todos">Todos</button>
+                    <button class="btn-filtro" data-filtro="html-css">HTML & CSS</button>
+                    <button class="btn-filtro" data-filtro="javascript">JavaScript</button>
+                </div>
+
+                <div id="projeto-container"></div>
+            </article>
+
+
+        </section>
+    </main>
+
+    <footer>
+        Portfólio desenvolvido por Mateus Teófilo
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
